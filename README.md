@@ -1,18 +1,17 @@
-# Ontología XXX
+# Ontología EDINT XXX (EDINT XXX Ontology)
 
-La ontología XXX represent el dominio XXXX.
+La ontología XXX representa el dominio ABC.
 
-
-# Propósito y alcance de la ontología
+# Propósito y alcance de la ontología (Purpose and scope of the ontology)
 
 El propósito de la ontología XXX es YYYY. 
 El alcance de la ontología XXX está limitado a ZZZZ.
 
-# Prefijo y espacio de nombres de la ontología
+# Prefijo y espacio de nombres (Prefix and namespace)
 
-El prefijo de la ontología es: XXX y se encuentra publicada en el espacio de nombres: https://webdomain.ext/def/domain/subdomain# 
+El prefijo de la ontología es: `XXX` y se encuentra publicada en el espacio de nombres: [http://vocab.linkeddata.es/datosabiertos/def/xxx/](http://vocab.linkeddata.es/datosabiertos/def/xxx/)
 
-# Modelo conceptual de la ontología
+# Modelo conceptual (Ontology conceptualization)
 
 Cada repositorio de desarrollo de ontologías debe incluir, en este README principal, una representación visual de la conceptualización de la ontología.
 Esta imagen ayuda a los usuarios y colaboradores a comprender rápidamente la estructura de la ontología, sus conceptos clave y las relaciones entre ellos.
@@ -21,10 +20,9 @@ Esta imagen ayuda a los usuarios y colaboradores a comprender rápidamente la es
 - Formatos aceptados: .svg, .png o .drawio.
 - Debe referenciarse en este README usando la sintaxis de Markdown, por ejemplo:
 
-
 ![Diagrama del modelo conceptual](diagrams/diagrama.png)
 
-# Estructura del repositorio
+# Estructura del repositorio (Repository structure)
 
 El repositorio debe contener (al menos) las siguientes carpetas
 
@@ -38,10 +36,12 @@ El repositorio debe contener (al menos) las siguientes carpetas
 | **requirements/** | Contiene todos los documentos utilizados para definir los requisitos de la ontología: ejemplos de datos, preguntas de competencia, requisitos funcionales, casos de uso, etc. |
 | **shapes/** | Contiene las restricciones SHACL utilizad para validar datos respecto a la ontología.  |
 
-# Mantenimiento del proyecto
+# Mantenimiento y evolución (Maintenance and evolution)
 
-Para gestionar esos incidentes o las mejoras sugeridas con respecto a la ontología, recomendamos seguir las guías proporcionadas en [Issues Management](https://github.com/nombre-repositorio/wiki/issues-management) para generar incidecias (trabajo en progreso).
+Para manejar las incidencias o mejoras sugeridas con respecto a la ontología, recomendamos seguir las guías proporcionadas en ([Issues Management](./ISSUES.md)) para generar una incidencia.
 
-# Financiación
+# Financiación (Funding)
 
-Incluir aquí la información sobre financiación del proyecto e imágenes necesarias.
+Esta ontología ha sido desarrollada en el contexto del Espacio de Datos para las Infraestructuras Urbanas Inteligentes ([EDINT](https://edint.es)).
+
+![Logos](./resources/EDINT_UE_V-Color.png)
